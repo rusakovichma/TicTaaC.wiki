@@ -12,7 +12,7 @@ according to the provided data flow diagram file described in a special lightwei
 | Parameter                                    | Description |
 |:--                                           |:--|
 | -h, --help                                   |Print this help message   |
-| --threatModel <file>                         |(Mandatory) Data flow diagram file to process.   |
+| --threatModel <file>                         |(Mandatory) [Data flow diagram file](https://github.com/rusakovichma/TicTaaC/master/expl/) to process.   |
 | --out <file>                                 |(Optional) The folder to write report to. This defaults to the current directory.   |
 | --outFormat <format>                         |(Optional) The report format (HTML, JSON). The default is HTML.  |
 | --mitigations <file>                         |(Optional) The file with [the mitigation strategy](https://github.com/rusakovichma/TicTaaC/blob/master/expl/mitigations.yml) for the corresponding threats from the report.|
